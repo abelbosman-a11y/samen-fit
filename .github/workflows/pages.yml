@@ -1,0 +1,39 @@
+name: Publiceren
+# main wordt de echte app (/samen-fit/), de test-tak komt op /samen-fit/test/.
+on:
+  push:
+    branches: [main, test]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  bouw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: main }
+        continue-on-error: true
+      - uses: actions/checkout@v4
+        with: { ref: test, path: test }
+        continue-on-error: true
+      - name: Site samenstellen
+        run: |
+          mkdir -p _site
+          if [ -d main ]; then rsync -a --exclude .git --exclude .github main/ _site/; else echo "Nog geen echte versie" > _site/index.html; fi
+          if [ -d test ]; then mkdir -p _site/test && rsync -a --exclude .git --exclude .github test/ _site/test/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+  zet-online:
+    needs: bouw
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

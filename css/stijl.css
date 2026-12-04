@@ -1,0 +1,34 @@
+:root{--bg:#f4f1ea;--kaart:#fff;--tekst:#1d2a26;--zacht:#5d6b66;--groen:#1f6f5c;--groen2:#d9ede6;--oranje:#e08a1e;--rand:#ddd8cc;--a:#2f6fb5;--b:#c2477a}
+@media (prefers-color-scheme:dark){:root{--bg:#16201d;--kaart:#202d29;--tekst:#eef3f0;--zacht:#a3b2ac;--groen:#4fb99b;--groen2:#27413a;--oranje:#f0a548;--rand:#34443f;--a:#6ea8ea;--b:#ec7fae}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tekst);font:17px/1.4 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:560px;margin:0 auto;padding:16px;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+h1{font-size:1.6rem;margin:.2em 0 .6em}h2{font-size:1.15rem;margin:1.2em 0 .5em}
+.kaart{background:var(--kaart);border:1px solid var(--rand);border-radius:16px;padding:14px;margin:0 0 12px}
+.zacht{color:var(--zacht);font-size:.9rem}
+button{font:inherit;border:0;border-radius:14px;padding:14px 16px;background:var(--groen);color:#fff;font-weight:600;min-height:48px;cursor:pointer}
+button.rustig{background:var(--groen2);color:var(--tekst)}
+button.link{background:none;color:var(--zacht);font-weight:400;text-decoration:underline;min-height:0;padding:8px}
+button.groot{width:100%;font-size:1.2rem;min-height:60px;margin:6px 0}
+button:disabled{opacity:.5}
+input,select{font:inherit;width:100%;padding:12px;border-radius:12px;border:1px solid var(--rand);background:var(--kaart);color:var(--tekst)}
+label{display:block;margin:10px 0 4px;font-weight:600}
+.rij{display:flex;gap:8px;align-items:center}.rij>*{flex:1}
+.punten{display:flex;gap:6px;margin:6px 0}
+.punt{width:22px;height:22px;border-radius:50%;border:2px solid var(--rand)}.punt.vol{background:var(--groen);border-color:var(--groen)}
+.a{color:var(--a)}.b{color:var(--b)}
+.sporter-kop{font-weight:700;display:flex;justify-content:space-between}
+.stepper{display:flex;align-items:center;gap:10px;margin:8px 0}
+.stepper button{width:64px;font-size:1.6rem;padding:0}
+.stepper .waarde{flex:1;text-align:center;font-size:2.6rem;font-weight:700}
+.klein-stepper button{width:44px;min-height:40px;font-size:1.2rem;padding:0}
+.voortgangsbalk{height:8px;background:var(--rand);border-radius:4px;overflow:hidden;margin:8px 0 14px}
+.voortgangsbalk>div{height:100%;background:var(--groen)}
+.rust{text-align:center;padding:30px 0}.rust .tijd{font-size:5rem;font-weight:800}
+.feest{background:var(--groen2);border-radius:14px;padding:12px;margin:8px 0;font-weight:600}
+.keuze{display:grid;gap:8px}
+.terug{margin-bottom:6px}
+svg.grafiek{width:100%;height:120px}
+.toenennu{display:flex;gap:10px;margin:6px 0}.toenennu>div{flex:1;background:var(--groen2);border-radius:12px;padding:8px;text-align:center}
+.toenennu b{display:block;font-size:1.5rem}
+.fout{color:#c0392b;font-weight:600}
