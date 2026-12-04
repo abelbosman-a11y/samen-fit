@@ -1,0 +1,8 @@
+{
+  "name": "samen-fit",
+  "private": true,
+  "description": "Samen sporten thuis: a Dutch workout log for two. Node is only used to run the tests; the app itself needs nothing.",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  }
+}

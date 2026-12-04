@@ -49,7 +49,7 @@ One step on the ladder of an oefening, from easier to harder (push-up against th
 _Avoid_: Level, variant, stage
 
 **Record**:
-The best a sporter has done in an oefening: the most herhalingen (or seconds) in one set. A new record is celebrated.
+The best a sporter has done in an oefening at a niveau: the most herhalingen (or seconds) in one set. A new record is celebrated.
 _Avoid_: PR, personal best
 
 ### Sharing
