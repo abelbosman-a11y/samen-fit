@@ -43,3 +43,17 @@ _Avoid_: Target, goal
 **Weekdoel**:
 The number of trainingen a sporter wants to do in one week.
 _Avoid_: Weekly goal, quota
+
+**Niveau**:
+One step on the ladder of an oefening, from easier to harder (push-up against the wall, on the knees, full). A sporter has a niveau per oefening, and moves up when the doel has grown to a high number.
+_Avoid_: Level, variant, stage
+
+**Record**:
+The best a sporter has done in an oefening: the most herhalingen (or seconds) in one set. A new record is celebrated.
+_Avoid_: PR, personal best
+
+### Sharing
+
+**Duocode**:
+The long secret code that names a duo's shared logboek; whoever has it can open and add to that duo's trainingen. It travels in a link or QR code, never typed.
+_Avoid_: Password, key, account
